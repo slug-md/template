@@ -9,7 +9,7 @@ Write Markdown in [posts](posts/). [Slug](https://github.com/slug-md/slug) build
 3. Edit [posts/hello-world.md](posts/hello-world.md). Replace the title and text, then commit to `main`.
 4. Open **Actions → Publish blog**. When deployment finishes, follow the link in the **deploy** job.
 
-If the first build ran before you enabled Pages, open **Actions → Publish blog → Run workflow** and select `main`.
+To publish without editing a post, open **Actions → Publish blog → Run workflow** and select `main`.
 
 ## Write another post
 
@@ -25,8 +25,13 @@ Write your story here.
 
 ## Enable comments
 
-Comments are optional. To let readers participate through GitHub Discussions, open **Settings → General → Features** and enable **Discussions**. Keep the **General** category. [Install Slug.md](https://github.com/apps/slug-md/installations/new) on this repository, then change `enabled: false` to `enabled: true` in [slug.yml](slug.yml) and commit.
+1. Open **Settings → General → Features** and enable **Discussions**.
+2. [Install Slug.md](https://github.com/apps/slug-md/installations/new) on this repository.
 
-After deployment, open a post and sign in to leave a comment. The first comment creates the discussion. You can disable comments on an individual post with `comments: false` in its front matter.
+Comments appear after the next deployment. For an immediate update, choose **Actions → Publish blog → Run workflow**. The first comment creates a discussion for that post.
 
-See the [Slug guide](https://github.com/slug-md/slug#write-and-publish-a-blog) for more publishing options.
+To disable comments on one post, add `comments: false` to its front matter.
+
+## Customize your blog
+
+Add `about.md` for an About page. For other settings, use the [workflow](.github/workflows/publish.yml) or an optional `slug.yml`. See the [configuration guide](https://github.com/slug-md/slug#configure-your-blog).

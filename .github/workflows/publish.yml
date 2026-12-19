@@ -14,6 +14,8 @@ concurrency:
 
 jobs:
   build:
+    # Let the author choose Pages settings before their first deployment.
+    if: github.event.created != true || github.repository == 'slug-md/template'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -23,7 +25,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: slug-md/slug@v0.1.1
+      - uses: slug-md/slug@v0.2.0
         with:
           upload: ${{ github.repository != 'slug-md/template' }}
 
