@@ -29,4 +29,4 @@ Comments are optional. To let readers participate through GitHub Discussions, op
 
 After deployment, open a post and sign in to leave a comment. The first comment creates the discussion. You can disable comments on an individual post with `comments: false` in its front matter.
 
-See the [Slug guide](https://github.com/slug-md/slug#write-posts) for more publishing options.
+See the [Slug guide](https://github.com/slug-md/slug#write-and-publish-a-blog) for more publishing options.
