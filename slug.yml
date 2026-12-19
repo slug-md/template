@@ -1,0 +1,4 @@
+# Change enabled to true after installing Slug.md and enabling Discussions.
+comments:
+  enabled: false
+  origin: https://comments.slug.md
